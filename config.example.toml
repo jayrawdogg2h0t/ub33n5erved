@@ -1,0 +1,15 @@
+# All endpoint values are placeholders. Set the Merino listener port to the
+# value documented for your deployment.
+[merino]
+host = "merino.example.invalid"
+port = 7443
+
+[smb]
+host = "fileserver.example.invalid"
+port = 445
+share = "example-share"
+
+[smb.credentials]
+username = "replace-me"
+domain = "EXAMPLE"
+password_env = "SMB_PASSWORD"

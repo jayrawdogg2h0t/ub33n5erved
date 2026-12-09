@@ -1,0 +1,11 @@
+[package]
+name = "ub33n5erved"
+version = "0.1.0"
+edition = "2021"
+description = "Typed, validated configuration for an authorized Merino/SMB integration"
+license = "MIT"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
+toml = "0.8"
