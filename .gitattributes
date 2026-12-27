@@ -1,0 +1,4 @@
+*c2-server/target/debug/c2-server filter=lfs diff=lfs merge=lfs -text
+*c2-server filter=lfs diff=lfs merge=lfs -text
+c2-server/target/debug/c2-server filter=lfs diff=lfs merge=lfs -text
+c2-server/target/debug/deps/shell_server-* filter=lfs diff=lfs merge=lfs -text
